@@ -1,4 +1,4 @@
-# Hi, I'm AbdulHannan 👋
+# Hi, I'm AbdulHannan 
 
 EECS student (Chabot College → transfer 2027) building systems at the
 **Stanford Nanofabrication Facility** and **Lawrence Berkeley National Laboratory (NERSC)**.
@@ -17,13 +17,13 @@ here. Here is what I have built:
 - **Furnace Monitoring** 
   Raspberry Pi vision system watching 12 semiconductor furnaces 24/7 at SNF.
   ArUco fiducial calibration, 100% classification accuracy over a 4-week pilot.
-- **Cleanroom Telemetry Nodes** — Fleet of battery-powered ESP32 environmental
+- **Cleanroom Telemetry Nodes** Fleet of battery-powered ESP32 environmental
   sensors ($10–14/node, 3-week battery life) streaming into SNF's lab
   management platform.
 
-📄 Also: STEM Center tutor for all math & CS courses at Chabot.
+Also: STEM Center tutor for all math & CS courses at Chabot.
 
-📫 abdulhannanm85@gmail.com
+abdulhannanm85@gmail.com
 
 <!--
 **abdulhannanm/abdulhannanm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
